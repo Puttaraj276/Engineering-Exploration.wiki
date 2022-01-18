@@ -1,4 +1,4 @@
- # QUESTIONS TO THE CLIENT:-
+![First aid dispensing machine](https://raw.githubusercontent.com/P-Odd-2022/Repo-12/9ceef1f6683afe47a772eb5c9d787b0aa9398e9e/Screenshot%20(4).png) # QUESTIONS TO THE CLIENT:-
 |SL.NO| QUESTIONS | ANSWERS | OBJECTIVE/CONSTRAINT/FUNCTION|
 |-----|-----------|---------|------|
 |1.|Should the first aid dispenser machine be fixed or portable?|It should be fixed |Objective|
