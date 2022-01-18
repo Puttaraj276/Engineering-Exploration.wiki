@@ -8,13 +8,13 @@
 |5.|The machine should be electrical or battery driven?|Battery driven| Objective|
 |6.|What should be the budget range of the machine?|Around Rs5000/-|Constraint|
 |7.|Should the machine be automatic or manual?|Semi-automatic |Objective|
-|8.|What are the other beneficial features that you want to include in the machine design?|Detect the required components ,and should be properly insulated to prevent electrocution |Function|
-|9.|How often do you want to refill this machine?| Once in a week |Constraint|
+|8.|How the the machine should detect the user |By sensing the cards |Function|
+|9.|How often do you want to refill this machine?|Whenever required |Constraint|
 |10.|What is the main benefit of the model?|To provide basic first aid items in emergency, and to treat minor injuries |Objective|
 |11.|What should be the size of the machine?|3ft×3ft×2ft|Constraint|
 |12.|What quantity of ointment and other creams must be dispensed on each use?|2-3 ml on each use |Constraint|
 |13.|Where do you want to use the dispensing machine| In schools and colleges |Objective|
-|14.|What are the indicators in the machine? |Indicate power supply and indicate if the container becomes empty |Function|
+|14.|What are the indicators in the machine? |Indicate power supply and indicate if the container becomes empty, and indicate the completion of task  |Function|
 |15| What are the number of components to be stored in the vending machine?|4-6 components |Constraint|
 |16| what are the other important features of the machine?| It should be durable and safe for all age groups, and use of standard parts in the machine. |Objective|
 
